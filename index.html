@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Switch Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img class="logo" src="images/tech-amplifiers-logo.png" alt="Tech Amplifiers: Committed to Amplify Your Skills" />
+    <h1>Job Switch Explorer</h1>
+    <p>Search, filter and compare roles for your next switch.</p>
+  </header>
+
+  <section class="controls">
+    <input id="search" type="text" placeholder="Search title, company or skill..." />
+    <select id="skill">
+      <option value="all">All tech stacks</option>
+    </select>
+    <select id="sort">
+      <option value="none">Sort by</option>
+      <option value="high">Salary: high to low</option>
+      <option value="low">Salary: low to high</option>
+    </select>
+    <label class="toggle">
+      <input id="remote" type="checkbox" /> Remote only
+    </label>
+  </section>
+
+  <p id="summary" class="summary">Loading jobs...</p>
+  <main id="jobs" class="jobs"></main>
+
+  <!-- type="module" lets us use import and export -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

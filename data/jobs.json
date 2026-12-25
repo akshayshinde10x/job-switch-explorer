@@ -1,0 +1,14 @@
+[
+  { "id": 1, "title": "React Developer", "company": "PixelSoft", "stack": "React", "skills": ["JavaScript", "React", "CSS"], "experience": 3, "salary": 12, "remote": true },
+  { "id": 2, "title": "Senior React Engineer", "company": "ShopSphere", "stack": "React", "skills": ["JavaScript", "React", "Redux"], "experience": 6, "salary": 28, "remote": false },
+  { "id": 3, "title": "Angular Developer", "company": "InsureTech", "stack": "Angular", "skills": ["Angular", "TypeScript", "HTML"], "experience": 3, "salary": 11, "remote": false },
+  { "id": 4, "title": "Senior Angular Developer", "company": "CloudNova", "stack": "Angular", "skills": ["Angular", "TypeScript", "RxJS"], "experience": 6, "salary": 24, "remote": true },
+  { "id": 5, "title": "Java Backend Developer", "company": "Bankwise", "stack": "Java", "skills": ["Java", "Spring Boot", "MySQL"], "experience": 4, "salary": 15, "remote": false },
+  { "id": 6, "title": "Full Stack Java Developer", "company": "HealthPlus", "stack": "Java", "skills": ["Java", "Spring Boot", "React"], "experience": 5, "salary": 20, "remote": true },
+  { "id": 7, "title": "Python Developer", "company": "DataLeaf", "stack": "Python", "skills": ["Python", "Django", "SQL"], "experience": 3, "salary": 13, "remote": true },
+  { "id": 8, "title": "Python Full Stack Developer", "company": "StartUply", "stack": "Python", "skills": ["Python", "FastAPI", "React"], "experience": 5, "salary": 19, "remote": false },
+  { "id": 9, "title": ".NET Developer", "company": "FinEdge", "stack": ".NET", "skills": ["C#", ".NET", "SQL"], "experience": 3, "salary": 12, "remote": false },
+  { "id": 10, "title": "Full Stack .NET Developer", "company": "TravelNest", "stack": ".NET", "skills": ["C#", ".NET", "Angular"], "experience": 5, "salary": 21, "remote": true },
+  { "id": 11, "title": "Java Microservices Developer", "company": "ByteCart", "stack": "Java", "skills": ["Java", "Spring Boot", "Kafka"], "experience": 6, "salary": 25, "remote": true },
+  { "id": 12, "title": "Python AI Engineer", "company": "DesignHub", "stack": "Python", "skills": ["Python", "GenAI", "FastAPI"], "experience": 4, "salary": 22, "remote": true }
+]
